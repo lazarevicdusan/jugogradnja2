@@ -20,6 +20,18 @@ $nonce = wp_create_nonce( 'jg_sofeija_contact' );
 			<a class="jg-btn jg-btn--gold" href="tel:+381648115880">064 81 15 880</a>
 			<span class="jg-sofeija-contact__catalog-label"><?= esc_html__( 'Погледајте целокупну понуду', 'jugogradnja' ) ?></span>
 			<a class="jg-btn jg-btn--gold jg-btn--catalog" href="<?= esc_url( jugogradnja_permalink_by_slug( 'katalozi' ) ) ?>"><?= esc_html__( 'Преузмите наш каталог', 'jugogradnja' ) ?></a>
+
+			<div class="jg-sofeija-contact__social">
+				<a class="jg-sofeija-contact__social-link" href="https://www.instagram.com/sofeyia.serbia/" target="_blank" rel="noopener" aria-label="Instagram">
+					<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
+				</a>
+				<a class="jg-sofeija-contact__social-link" href="https://www.facebook.com/p/Sofeyia-Serbia-61595534978079/" target="_blank" rel="noopener" aria-label="Facebook">
+					<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 8.5h2.5V5h-2.5c-2.21 0-4 1.79-4 4v2H9v3.5h2v7h3.5v-7h2.5l.5-3.5h-3v-2c0-.55.45-1 1-1z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+				</a>
+				<a class="jg-sofeija-contact__social-link" href="https://www.linkedin.com/company/sofeiya/" target="_blank" rel="noopener" aria-label="LinkedIn">
+					<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" stroke="currentColor" stroke-width="1.6"/><circle cx="7.2" cy="8" r="1.3" fill="currentColor"/><path d="M7.2 11v7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M11.5 18v-4.2c0-1.5 1-2.3 2.2-2.3s2.1.8 2.1 2.3V18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M11.5 11v7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+				</a>
+			</div>
 		</div>
 		<div class="jg-sofeija-contact__right">
 			<?php if ( isset( $_GET['jg_sent'] ) && 'sofeija' === $_GET['jg_sent'] ) : ?>

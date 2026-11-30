@@ -5415,6 +5415,27 @@
   color: #c5a059;
   margin-top: 8px;
 }
+.jg-sofeija-contact__social {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+.jg-sofeija-contact__social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid #c5a059;
+  color: #c5a059;
+  transition: background 150ms, color 150ms;
+}
+.jg-sofeija-contact__social-link:hover,
+.jg-sofeija-contact__social-link:focus-visible {
+  background: #c5a059;
+  color: #fff;
+}
 .jg-sofeija-contact__left {
   display: flex;
   flex-direction: column;
